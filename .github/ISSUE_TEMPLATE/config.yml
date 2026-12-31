@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a Security Vulnerability
+    url: https://github.com/PirateNetwork/pirate/security/advisories/new
+    about: Privately report security issues affecting Pirate Chain wallets, protocol, or piratechain.com.
+  - name: Pirate Chain Community Discord
+    url: https://piratechain.com/discord/
+    about: Get live community help, wallet support, and join development discussions.
+  - name: Pirate Chain FAQ & Documentation
+    url: https://piratechain.com/faq/
+    about: Browse answers covering Ironwood, Stashi Wallet, atomic swaps, mining, and vARRR.
