@@ -101,7 +101,7 @@ This repository powers **piratechain.com** using pure static HTML5, modular CSS3
 | :--- | :--- |
 | **Zero Trackers & CDNs** | Zero analytics, zero cookies, zero external font or script CDNs. `Inter` and `IBM Plex Mono` (`.woff2`) and all SVG/WebP assets are self-hosted. |
 | **Tor Safest Mode Ready** | Navigation, wallet release matrices, FAQs, static blog pagination (`/blog/page/N/`), static topic hubs (`/blog/topics/<slug>/`), and YouTube preview cards work with JavaScript completely disabled. |
-| **Automated Wallet Sync** | [`.github/workflows/sync-wallet-releases.yml`](.github/workflows/sync-wallet-releases.yml) polls upstream `PirateNetwork` releases every 30 minutes (or on dispatch) to update download links, SHA-256 checksums, GPG signatures, and JSON-LD metadata automatically. |
+| **Automated Wallet Sync** | [`.github/workflows/sync-wallet-releases.yml`](.github/workflows/sync-wallet-releases.yml) runs on upstream `repository_dispatch` release events (and manual dispatch) from `PirateNetwork` wallet repos to update download links, SHA-256 checksums, GPG signatures, and JSON-LD metadata automatically. |
 | **First-Party Blog Media** | 117 official posts (2018 through 2026) with Atom feed (`/blog/feed.xml`) and local JSON search index. Historical archive media is served from first-party [`PirateNetwork/piratechain-media`](https://github.com/PirateNetwork/piratechain-media) (`media.piratechain.com`), while 2026 covers live locally in `assets/img/blog/`. |
 | **Automated CI Integrity Gate** | Every PR and deployment runs [`scripts/verify-site.mjs`](scripts/verify-site.mjs) to enforce zero external trackers, valid internal links & asset dimensions, valid JSON-LD schemas, official donation address and Ironwood viewing key guards, and release manifest checks. |
 
@@ -109,7 +109,7 @@ This repository powers **piratechain.com** using pure static HTML5, modular CSS3
 
 ```mermaid
 flowchart LR
-  A["Upstream Releases<br/>pirate · Stashi-Wallet · lite-recovery"] --> B["Sync Wallet Releases<br/>(30m cron / dispatch)"]
+  A["Upstream Releases<br/>pirate · Stashi-Wallet · lite-recovery"] --> B["Sync Wallet Releases<br/>(repository_dispatch)"]
   C["Blog Posts & Site Edits<br/>content/blog/*.md & HTML"] --> D["build-blog.mjs"]
   B --> E["verify-site.mjs<br/>Zero-Tracker · Links · Keys · Schema"]
   D --> E

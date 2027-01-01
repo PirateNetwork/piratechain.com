@@ -1,8 +1,6 @@
 name: Sync Wallet Releases
 
 on:
-  schedule:
-    - cron: "*/30 * * * *"
   repository_dispatch:
     types: [wallet-release]
   workflow_dispatch:
