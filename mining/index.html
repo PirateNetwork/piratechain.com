@@ -162,7 +162,7 @@
       <div class="page-hero-meta">
         <span class="badge badge-gold">Equihash (200,9)</span>
         <span class="badge badge-gold">60-Second Blocks</span>
-        <span class="badge badge-gold">Era 11: 0.25 ARRR / Block</span>
+        <span class="badge badge-gold">Era 12: 0.125 ARRR / Block</span>
       </div>
     </div>
   </section>
@@ -195,7 +195,7 @@
               </div>
               <div class="field">
                 <label for="calc-block-reward">Block Reward (ARRR)</label>
-                <input id="calc-block-reward" type="number" min="0.0001" step="any" value="0.25">
+                <input id="calc-block-reward" type="number" min="0.0001" step="any" value="0.125">
               </div>
               <div class="field">
                 <label for="calc-pool-fee">Pool Fee (%)</label>
@@ -216,8 +216,9 @@
               <div class="field">
                 <label>Halving Era Presets</label>
                 <div class="button-row">
-                  <button type="button" class="button button-subtle button-sm" data-reward-preset="0.25">Era 11 (0.25)</button>
                   <button type="button" class="button button-subtle button-sm" data-reward-preset="0.125">Era 12 (0.125)</button>
+                  <button type="button" class="button button-subtle button-sm" data-reward-preset="0.0625">Era 13 (0.0625)</button>
+                  <button type="button" class="button button-subtle button-sm" data-reward-preset="0.03125">Era 14 (0.03125)</button>
                 </div>
               </div>
             </div>
@@ -225,15 +226,15 @@
             <dl class="calc-results" aria-label="Estimated mining output">
               <div class="calc-stat">
                 <dt>Daily Output</dt>
-                <dd id="out-daily-arrr">0.9979 ARRR</dd>
+                <dd id="out-daily-arrr">0.499 ARRR</dd>
               </div>
               <div class="calc-stat">
                 <dt>Monthly Output</dt>
-                <dd id="out-monthly-arrr">30.37 ARRR</dd>
+                <dd id="out-monthly-arrr">15.1871 ARRR</dd>
               </div>
               <div class="calc-stat">
                 <dt>Yearly Output</dt>
-                <dd id="out-yearly-arrr">364.5 ARRR</dd>
+                <dd id="out-yearly-arrr">182.2451 ARRR</dd>
               </div>
               <div class="calc-stat">
                 <dt>Network Share</dt>
@@ -274,8 +275,8 @@
               <dd>1,440</dd>
             </div>
             <div class="calc-stat">
-              <dt>Era 11</dt>
-              <dd>0.25 ARRR</dd>
+              <dt>Era 12</dt>
+              <dd>0.125 ARRR</dd>
             </div>
           </dl>
           <p class="meta-updated" style="margin-top: 0.35rem;">Mine directly to a self-custody wallet address rather than an exchange deposit address.</p>
@@ -440,10 +441,10 @@
                 <span class="meta-updated">99.9%</span>
               </td>
             </tr>
-            <tr class="col-highlight">
-              <th scope="row">Era 11 (Current)</th>
+            <tr>
+              <th scope="row">Era 11</th>
               <td class="mono">3,888,851 - 4,277,735</td>
-              <td>Mar 2026 - Dec 2026</td>
+              <td>Mar 2026 - Jan 2027</td>
               <td class="mono">0.25 ARRR</td>
               <td class="mono">97,221</td>
               <td>
@@ -451,15 +452,37 @@
                 <span class="meta-updated">99.95%</span>
               </td>
             </tr>
-            <tr>
-              <th scope="row">Era 12 (Next)</th>
+            <tr class="col-highlight">
+              <th scope="row">Era 12 (Current)</th>
               <td class="mono">4,277,736 - 4,666,620</td>
-              <td>Est. Late Dec 2026</td>
+              <td>Jan 2027 - Est. Sep 2027</td>
               <td class="mono">0.125 ARRR</td>
               <td class="mono">48,611</td>
               <td>
-                <div class="halving-bar-track" aria-hidden="true"><div class="halving-bar-fill" style="width: 99.97%;"></div></div>
-                <span class="meta-updated">99.97%</span>
+                <div class="halving-bar-track" aria-hidden="true"><div class="halving-bar-fill" style="width: 99.98%;"></div></div>
+                <span class="meta-updated">99.98%</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Era 13 (Next)</th>
+              <td class="mono">4,666,621 - 5,055,505</td>
+              <td>Est. Sep 2027 - Jun 2028</td>
+              <td class="mono">0.0625 ARRR</td>
+              <td class="mono">24,305</td>
+              <td>
+                <div class="halving-bar-track" aria-hidden="true"><div class="halving-bar-fill" style="width: 99.99%;"></div></div>
+                <span class="meta-updated">99.99%</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Era 14</th>
+              <td class="mono">5,055,506 - 5,444,390</td>
+              <td>Est. Jun 2028 - Mar 2029</td>
+              <td class="mono">0.03125 ARRR</td>
+              <td class="mono">12,153</td>
+              <td>
+                <div class="halving-bar-track" aria-hidden="true"><div class="halving-bar-fill" style="width: 99.99%;"></div></div>
+                <span class="meta-updated">99.994%</span>
               </td>
             </tr>
           </tbody>

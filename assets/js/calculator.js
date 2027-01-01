@@ -51,7 +51,7 @@
   function calculate() {
     const miner = Math.max(0, num(inputs.miner, 0));
     const network = Math.max(0.001, num(inputs.network, 1));
-    const reward = Math.max(0, num(inputs.reward, 0.25));
+    const reward = Math.max(0, num(inputs.reward, 0.125));
     const feePct = Math.min(99, Math.max(0, num(inputs.fee, 1)));
     const watts = Math.max(0, num(inputs.watts, 0));
     const kwhCost = Math.max(0, num(inputs.kwhCost, 0));
@@ -91,7 +91,7 @@
     }
   }
 
-  /* Quick Era presets (Era 11 current 0.25 ARRR vs Era 12 next 0.125 ARRR) */
+  /* Quick Era presets (Era 12 current 0.125 ARRR, Era 13 0.0625 ARRR, Era 14 0.03125 ARRR) */
   document.querySelectorAll('[data-reward-preset]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const val = btn.getAttribute('data-reward-preset');
