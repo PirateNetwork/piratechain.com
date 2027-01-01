@@ -9,7 +9,7 @@
 - Consensus: Equihash (200,9) Proof of Work + Komodo dPoW Litecoin notarization
 - Block Time: 60 seconds
 - Halving Interval: 388,885 blocks (~270 days)
-- Current Block Subsidy: 0.125 ARRR per block (Era 12)
+- [Current block subsidy and next halving](https://explorer.piratechain.com/stats/stats.json) (`reward`, `nextReward`, `nextHalvingHeight` and `nextHalvingEta` in Unix seconds)
 - Shielded Pool: Ironwood (native pirate1... unified shielded addresses; skipped Orchard on October 3, 2026) and legacy Sapling (zs1...)
 - Official General Donation Address (ARRR, Ironwood Unified): pirate1gnakevaf7kv2rpcjssahj9uql2juf7kacqra0ynf6j47wsk67evme0f6y0t2r2fl55dqxpktjch
 - Official General Donation Viewing Key: pirate-extended-viewing-key1qvxcu58qqyqqpqqrmdd78m3vc43m6yn7w5ufaq7tuuev3dsazkzd62y68x0n0qe60z3pp2dv9efqmnncnh5x86yx7xt4j78xyw5vp2f3qq4c64swm6zpxg564hzny6g5swdrf6t9nh5h6ny3szf6g4n2r4yh4cy0xcxcpzq3hp4g9lzkl54dk7ww9g0jvpargv4l9u4e46g9jz7e38md69pxwgaq78hs4e

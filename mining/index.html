@@ -162,7 +162,7 @@
       <div class="page-hero-meta">
         <span class="badge badge-gold">Equihash (200,9)</span>
         <span class="badge badge-gold">60-Second Blocks</span>
-        <span class="badge badge-gold">Era 12: 0.125 ARRR / Block</span>
+        <span class="badge badge-gold" id="mining-reward-badge">Example · Era 12: 0.125 ARRR / Block</span>
       </div>
     </div>
   </section>
@@ -174,7 +174,7 @@
           <span class="kicker">Zero-Tracker Local Estimator</span>
           <h2 id="calc-title">Pirate Chain Mining Calculator</h2>
         </div>
-        <p>Estimate gross and net rewards locally with zero external API calls. Check live ARRR hashrate on the <a class="prose-link" href="https://explorer.piratechain.com/stats/" target="_blank" rel="noopener noreferrer">block explorer</a> or <a class="prose-link" href="https://dexstats.info/piratehash.php" target="_blank" rel="nofollow noopener noreferrer">Dexstats</a> and enter it below.</p>
+        <p>Your inputs stay in your browser. The page checks the <a class="prose-link" href="https://explorer.piratechain.com/stats/" target="_blank" rel="noopener noreferrer">block explorer</a> once for the current reward and halving estimate. Enter the live ARRR hashrate from the explorer or <a class="prose-link" href="https://dexstats.info/piratehash.php" target="_blank" rel="nofollow noopener noreferrer">Dexstats</a>.</p>
       </div>
 
       <div class="grid-2 grid-mining">
@@ -195,7 +195,7 @@
               </div>
               <div class="field">
                 <label for="calc-block-reward">Block Reward (ARRR)</label>
-                <input id="calc-block-reward" type="number" min="0.0001" step="any" value="0.125">
+                <input id="calc-block-reward" type="number" min="0.00000001" step="any" value="0.125">
               </div>
               <div class="field">
                 <label for="calc-pool-fee">Pool Fee (%)</label>
@@ -275,8 +275,8 @@
               <dd>1,440</dd>
             </div>
             <div class="calc-stat">
-              <dt>Era 12</dt>
-              <dd>0.125 ARRR</dd>
+              <dt id="mining-era">Era 12</dt>
+              <dd id="mining-reward">0.125 ARRR</dd>
             </div>
           </dl>
           <p class="meta-updated" style="margin-top: 0.35rem;">Mine directly to a self-custody wallet address rather than an exchange deposit address.</p>
@@ -345,9 +345,9 @@
           <p>100% of every block reward goes straight to proof-of-work miners.</p>
         </article>
         <article class="card card-featured">
-          <span class="badge badge-gold">Emission Cadence</span>
-          <h3>388,885-Block Halvings</h3>
-          <p>Rewards halve every 388,885 blocks (~270 days), issuing over 99.9% of supply in the first decade.</p>
+          <span class="badge badge-gold">Next Halving</span>
+          <h3 id="halving-countdown">Every 388,885 Blocks</h3>
+          <p id="next-halving">Rewards halve roughly every 270 days. The exact date depends on how quickly miners find blocks.</p>
         </article>
       </div>
 
@@ -360,13 +360,13 @@
               <th scope="col">Timeframe</th>
               <th scope="col">Block Reward</th>
               <th scope="col">Era Issuance (ARRR)</th>
-              <th scope="col">Cumulative Mined</th>
+              <th scope="col">Cumulative Issuance</th>
             </tr>
           </thead>
-          <tbody>
+          <tbody id="halving-schedule">
             <tr>
               <th scope="row">Era 1</th>
-              <td class="mono">1 - 388,885</td>
+              <td class="mono">0 - 388,884</td>
               <td>Aug 2018 - May 2019</td>
               <td class="mono">256 ARRR</td>
               <td class="mono">99,554,560</td>
@@ -377,7 +377,7 @@
             </tr>
             <tr>
               <th scope="row">Era 2</th>
-              <td class="mono">388,886 - 777,770</td>
+              <td class="mono">388,885 - 777,769</td>
               <td>May 2019 - Feb 2020</td>
               <td class="mono">128 ARRR</td>
               <td class="mono">49,777,280</td>
@@ -388,8 +388,8 @@
             </tr>
             <tr>
               <th scope="row">Era 3</th>
-              <td class="mono">777,771 - 1,166,655</td>
-              <td>Feb 2020 - Nov 2020</td>
+              <td class="mono">777,770 - 1,166,654</td>
+              <td>Feb 2020 - Dec 2020</td>
               <td class="mono">64 ARRR</td>
               <td class="mono">24,888,640</td>
               <td>
@@ -399,8 +399,8 @@
             </tr>
             <tr>
               <th scope="row">Era 4</th>
-              <td class="mono">1,166,656 - 1,555,540</td>
-              <td>Nov 2020 - Aug 2021</td>
+              <td class="mono">1,166,655 - 1,555,539</td>
+              <td>Dec 2020 - Sep 2021</td>
               <td class="mono">32 ARRR</td>
               <td class="mono">12,444,320</td>
               <td>
@@ -410,8 +410,8 @@
             </tr>
             <tr>
               <th scope="row">Era 5 - 8</th>
-              <td class="mono">1,555,541 - 3,111,080</td>
-              <td>Aug 2021 - Jul 2024</td>
+              <td class="mono">1,555,540 - 3,111,079</td>
+              <td>Sep 2021 - Sep 2024</td>
               <td class="mono">16 to 2 ARRR</td>
               <td class="mono">11,666,550</td>
               <td>
@@ -421,8 +421,8 @@
             </tr>
             <tr>
               <th scope="row">Era 9</th>
-              <td class="mono">3,111,081 - 3,499,965</td>
-              <td>Jul 2024 - Apr 2025</td>
+              <td class="mono">3,111,080 - 3,499,964</td>
+              <td>Sep 2024 - Jun 2025</td>
               <td class="mono">1.0 ARRR</td>
               <td class="mono">388,885</td>
               <td>
@@ -432,8 +432,8 @@
             </tr>
             <tr>
               <th scope="row">Era 10</th>
-              <td class="mono">3,499,966 - 3,888,850</td>
-              <td>Apr 2025 - Mar 2026</td>
+              <td class="mono">3,499,965 - 3,888,849</td>
+              <td>Jun 2025 - Mar 2026</td>
               <td class="mono">0.5 ARRR</td>
               <td class="mono">194,442</td>
               <td>
@@ -443,8 +443,8 @@
             </tr>
             <tr>
               <th scope="row">Era 11</th>
-              <td class="mono">3,888,851 - 4,277,735</td>
-              <td>Mar 2026 - Jan 2027</td>
+              <td class="mono">3,888,850 - 4,277,734</td>
+              <td>Mar 2026 - Dec 2026</td>
               <td class="mono">0.25 ARRR</td>
               <td class="mono">97,221</td>
               <td>
@@ -452,10 +452,10 @@
                 <span class="meta-updated">99.95%</span>
               </td>
             </tr>
-            <tr class="col-highlight">
-              <th scope="row">Era 12 (Current)</th>
-              <td class="mono">4,277,736 - 4,666,620</td>
-              <td>Jan 2027 - Est. Sep 2027</td>
+            <tr data-era="12">
+              <th scope="row">Era 12</th>
+              <td class="mono">4,277,735 - 4,666,619</td>
+              <td>Dec 2026 - Est. Sep 2027</td>
               <td class="mono">0.125 ARRR</td>
               <td class="mono">48,611</td>
               <td>
@@ -463,9 +463,9 @@
                 <span class="meta-updated">99.98%</span>
               </td>
             </tr>
-            <tr>
-              <th scope="row">Era 13 (Next)</th>
-              <td class="mono">4,666,621 - 5,055,505</td>
+            <tr data-era="13">
+              <th scope="row">Era 13</th>
+              <td class="mono">4,666,620 - 5,055,504</td>
               <td>Est. Sep 2027 - Jun 2028</td>
               <td class="mono">0.0625 ARRR</td>
               <td class="mono">24,305</td>
@@ -474,9 +474,9 @@
                 <span class="meta-updated">99.99%</span>
               </td>
             </tr>
-            <tr>
+            <tr data-era="14">
               <th scope="row">Era 14</th>
-              <td class="mono">5,055,506 - 5,444,390</td>
+              <td class="mono">5,055,505 - 5,444,389</td>
               <td>Est. Jun 2028 - Mar 2029</td>
               <td class="mono">0.03125 ARRR</td>
               <td class="mono">12,153</td>
